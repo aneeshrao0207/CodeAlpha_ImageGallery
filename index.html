@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PixelVault | Modern Image Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ==========================
+     LOADER
+========================== -->
+
+<div id="loader">
+
+<div class="loader-content">
+
+<div class="loader-logo">
+
+<i class="fa-solid fa-images"></i>
+
+</div>
+
+<h2>PixelVault</h2>
+
+<div class="loading-bar">
+
+<span></span>
+
+</div>
+
+<p>Loading Amazing Photography...</p>
+
+</div>
+
+</div>
+
+<!-- ==========================
+BACKGROUND BLOBS
+========================== -->
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="blob blob3"></div>
+
+<!-- ==========================
+HEADER
+========================== -->
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+<i class="fa-solid fa-camera-retro"></i>
+
+<span>PixelVault</span>
+
+</div>
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</nav>
+
+<section class="hero">
+
+<h1>
+
+Discover Beautiful Photography
+
+</h1>
+
+<p>
+
+A premium responsive image gallery built with HTML, CSS & JavaScript featuring search, favorites, lightbox, animations and modern glassmorphism UI.
+
+</p>
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search images...">
+
+</div>
+
+</section>
+
+<!-- ==========================
+STATISTICS
+========================== -->
+
+<section class="stats">
+
+<div class="stat-card">
+
+<h2 id="photoCount">12</h2>
+
+<p>Photos</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>4</h2>
+
+<p>Categories</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2 id="favCount">0</h2>
+
+<p>Favorites</p>
+
+</div>
+
+</section>
+
+<!-- ==========================
+FILTERS
+========================== -->
+
+<div class="filters">
+
+<button class="filter active" data-filter="all">
+
+All
+
+</button>
+
+<button class="filter" data-filter="nature">
+
+Nature
+
+</button>
+
+<button class="filter" data-filter="city">
+
+City
+
+</button>
+
+<button class="filter" data-filter="animals">
+
+Animals
+
+</button>
+
+<button class="filter" data-filter="technology">
+
+Technology
+
+</button>
+
+<button class="filter" data-filter="favorites">
+
+❤️ Favorites
+
+</button>
+
+</div>
+
+</header>
+
+<!-- ==========================
+GALLERY
+========================== -->
+
+<main class="gallery">
+
+<!-- Nature -->
+
+<div class="card nature">
+
+<img src="images/Nature1.jpg">
+
+<div class="overlay">
+
+<h3>Forest</h3>
+
+<p>Nature</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<div class="card nature">
+
+<img src="images/Nature2.jpg">
+
+<div class="overlay">
+
+<h3>Mountain</h3>
+
+<p>Nature</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<div class="card nature">
+
+<img src="images/Nature3.jpg">
+
+<div class="overlay">
+
+<h3>Sunset</h3>
+
+<p>Nature</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<!-- City -->
+
+<div class="card city">
+
+<img src="images/City1.jpg">
+
+<div class="overlay">
+
+<h3>Evening Lights</h3>
+
+<p>City</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<div class="card city">
+
+<img src="images/City2.jpg">
+
+<div class="overlay">
+
+<h3>City's Heart</h3>
+
+<p>City</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<div class="card city">
+
+<img src="images/City3.jpg">
+
+<div class="overlay">
+
+<h3>Down Town</h3>
+
+<p>City</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<!-- Animals -->
+
+<div class="card animals">
+
+<img src="images/Animal1.jpg">
+
+<div class="overlay">
+
+<h3>Tiger</h3>
+
+<p>Animals</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<div class="card animals">
+
+<img src="images/Animal2.jpg">
+
+<div class="overlay">
+
+<h3>Elephant</h3>
+
+<p>Animals</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<div class="card animals">
+
+<img src="images/Animal3.jpg">
+
+<div class="overlay">
+
+<h3>Dog</h3>
+
+<p>Animals</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<!-- Technology -->
+
+<div class="card technology">
+
+<img src="images/Tech1.jpg">
+
+<div class="overlay">
+
+<h3>Programming</h3>
+
+<p>Technology</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<div class="card technology">
+
+<img src="images/Tech2.jpg">
+
+<div class="overlay">
+
+<h3>AI</h3>
+
+<p>Technology</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+<div class="card technology">
+
+<img src="images/Tech3.jpg">
+
+<div class="overlay">
+
+<h3>Stocks</h3>
+
+<p>Technology</p>
+
+<button class="viewBtn">
+
+View
+
+</button>
+
+</div>
+
+<i class="fa-regular fa-heart favorite"></i>
+
+</div>
+
+</main>
+
+<!-- ==========================
+LIGHTBOX
+========================== -->
+
+<div class="lightbox">
+
+<span class="close">
+
+<i class="fa-solid fa-xmark"></i>
+
+</span>
+
+<button class="prev">
+
+<i class="fa-solid fa-chevron-left"></i>
+
+</button>
+
+<img id="lightboxImage">
+
+<button class="next">
+
+<i class="fa-solid fa-chevron-right"></i>
+
+</button>
+
+<div class="info">
+
+<h2 id="imgTitle">
+
+Mountain
+
+</h2>
+
+<p id="imgCategory">
+
+Nature
+
+</p>
+
+<p id="imgCounter">
+
+1 / 12
+
+</p>
+
+<div class="actions">
+
+<button id="fullscreen">
+
+<i class="fa-solid fa-expand"></i>
+
+Fullscreen
+
+</button>
+
+<a id="downloadBtn" download>
+
+<i class="fa-solid fa-download"></i>
+
+Download
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+Designed & Developed by
+
+<strong>Aneesh Rao S V</strong>
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
